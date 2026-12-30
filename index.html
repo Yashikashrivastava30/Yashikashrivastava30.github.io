@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0d1b"><meta name="description" content="Yashika Srivastava — computer science undergraduate, software developer, and creative problem solver. Explore projects, engineering skills, and experience.">
+<title>Yashika Srivastava | Beyond the Universe</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="galaxy.css"><link rel="preload" href="assets/whirlpool.png" as="image">
+</head>
+<body>
+<section id="galaxy-intro" class="galaxy-intro" role="dialog" aria-modal="true" aria-label="Enter my universe" hidden>
+  <div class="galaxy-image" aria-hidden="true"></div><div class="galaxy-vignette" aria-hidden="true"></div>
+  <canvas id="flight" aria-hidden="true"></canvas>
+  <div class="intro-top"><span class="intro-brand"><i></i> YS STUDIO</span><button type="button" id="skip-intro" class="skip-intro">Skip intro</button></div>
+  <div class="intro-content" id="intro-content">
+    <p class="intro-kicker"><span></span> A journey through space</p>
+    <h1>Enter my<br><em>universe.</em></h1>
+    <p class="intro-description">Travel beyond the familiar, into a universe of ideas.</p>
+    <button type="button" id="enter-universe" class="enter-button"><span class="portal-glyph" aria-hidden="true"></span> Enter My Universe</button>
+  </div>
+  <div id="warp-status" class="warp-status" role="status" hidden><span>HYPERSPACE</span><div class="warp-progress"><i></i></div></div>
+  
+</section>
+<div id="portfolio-shell">
+<a class="skip" href="#main">Skip to content</a>
+<div id="scroll-meter" aria-hidden="true"></div><header class="header"><div class="nav-inner">
+<a class="brand" href="#home" aria-label="Yashika, home">ys<span>.</span></a>
+<button class="menu" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+<nav id="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#work">Projects</a><a href="#skills">Toolkit</a><a href="#experience">Experience</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
+<button class="nav-cta" id="replay-intro" type="button">Replay intro</button>
+</div></header>
+<main id="main">
+<section id="home" class="hero section">
+<div class="arrival-scene" aria-hidden="true"><div class="arrival-nebula"></div><div class="planet"><div class="planet-surface"></div></div><div class="orbit-trail trail-a"></div><div class="orbit-trail trail-b"></div><div class="crystal crystal-a"><div></div><div></div><div></div><div></div></div><div class="crystal crystal-b"><div></div><div></div><div></div><div></div></div><div class="crystal crystal-c"><div></div><div></div><div></div><div></div></div></div>
+<div class="hero-copy"><p class="availability"><span></span> Open to software engineering internships</p>
+<p class="eyebrow arrival-kicker">Hello, I'm</p><h1><span>Yashika</span><br>Srivastava<span class="name-dot">.</span></h1>
+<p class="hero-role">Software engineering, creative development<br>and applied intelligence.</p>
+<p class="intro">B.Tech CSE at VIT Bhopal · Building thoughtful software across web development, computer vision and intelligent systems.</p>
+<div class="hero-actions"><a class="button primary" href="#work">Explore my work</a><a class="button secondary" href="#contact">Get in touch</a></div>
+<div class="socials"><a href="https://github.com/Yashikashrivastava30" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/yashika-shrivastava-230300304/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://leetcode.com/u/yashikasrivastava_/" target="_blank" rel="noopener noreferrer">LeetCode</a></div>
+</div><div class="hero-foot"><span>VIT Bhopal · B.Tech CSE · 2028</span><a href="#about">Discover my journey</a></div></section>
+<section id="about" class="section"><div class="section-head"><div><p class="eyebrow">ABOUT ME</p><h2>Curiosity meets <span>craft.</span></h2></div><p>I like building interfaces that respond to how people speak, move and work.</p></div>
+<div class="about-grid"><article class="panel bio"><h3>Hi, I'm Yashika.</h3><p>I'm a Computer Science and Engineering undergraduate at VIT Bhopal University, graduating in 2028. I enjoy understanding how systems work, designing intuitive experiences and turning ideas into functional applications.</p><p>My work spans full-stack development, voice interfaces, computer vision and applied AI. My software development internship at Stepfinity gave me practical exposure to business workflows and backend services. Alongside projects, I'm strengthening C++ problem solving, operating systems, databases, software engineering and cloud fundamentals.</p><p>I also enjoy innovation and creative collaboration — from contributing to a government-registered design to leading event management activities in my university's Fine Arts Club.</p></article>
+<div class="about-side"><article class="panel milestone"><span class="mini-label">EDUCATION</span><h3>B.Tech · CSE</h3><p>VIT Bhopal University<br>2024–2028</p></article><article class="panel milestone"><span class="mini-label">CURRENT FOCUS</span><h3>Engineering depth</h3><p>DSA, backend systems, cloud computing and dependable applications.</p></article><article class="panel milestone"><span class="mini-label">WHAT DRIVES ME</span><h3>Build to learn.</h3><p>Combine curiosity, technical understanding and thoughtful design.</p></article></div></div></section>
+<section id="work" class="section"><div class="section-head"><div><p class="eyebrow">PROJECT EXPLORER</p><h2>Project <span>atlas.</span></h2></div><p>Select a project to explore its features, technology and source code.</p></div>
+<div class="project-toolbar"><div id="filters" class="filters" role="group" aria-label="Filter projects"></div><label class="search"><span>Search</span><input id="search" type="search" placeholder="Find a project..." aria-label="Search projects"></label></div>
+<p class="result-count" id="result-count" aria-live="polite"></p><div id="projects" class="mission-control"><div id="mission-list" class="mission-list" aria-label="Projects"></div><div id="mission-preview" class="mission-preview"></div></div><noscript>View all projects directly on <a href="https://github.com/Yashikashrivastava30?tab=repositories">GitHub</a>.</noscript>
+<a class="button secondary all-work" href="https://github.com/Yashikashrivastava30?tab=repositories" target="_blank" rel="noopener noreferrer">Browse GitHub repositories</a></section>
+<section id="skills" class="section"><div class="section-head"><div><p class="eyebrow">TOOLKIT</p><h2>Technical <span>toolkit.</span></h2></div><p>Technologies I've used in projects and areas I'm actively learning.</p></div><div class="skills-grid">
+<article class="panel skill"><span class="skill-icon">{ }</span><h3>Programming</h3><p>Problem solving and core application logic.</p><div class="tags"><span>C++</span><span>Python</span><span>Java</span><span>JavaScript</span><span>TypeScript</span><span>SQL</span></div></article>
+<article class="panel skill"><span class="skill-icon">&lt;/&gt;</span><h3>Web & backend</h3><p>Responsive interfaces and API-driven services.</p><div class="tags"><span>HTML & CSS</span><span>React</span><span>Node.js</span><span>Express</span><span>Flask</span><span>FastAPI</span></div></article>
+<article class="panel skill"><span class="skill-icon">◉</span><h3>Data & intelligence</h3><p>Working with structured data and applied computing.</p><div class="tags"><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Microsoft Fabric</span><span>OpenCV</span><span>MediaPipe</span><span>Streamlit</span><span>MATLAB</span></div></article>
+<article class="panel skill"><span class="skill-icon">⌘</span><h3>Tools & systems</h3><p>Version control, environments and platforms.</p><div class="tags"><span>Git / GitHub</span><span>Linux / Bash</span><span>OutSystems</span><span>AWS (learning)</span><span>VS Code</span></div></article>
+</div><div class="coding panel"><div><p class="mini-label">PROBLEM SOLVING</p><h3>Consistent practice, stronger fundamentals.</h3><p>I'm building my DSA foundations in C++ and using coding challenges to improve algorithmic thinking.</p></div><a class="button secondary" href="https://leetcode.com/u/yashikasrivastava_/" target="_blank" rel="noopener noreferrer">Visit LeetCode profile</a></div></section>
+<section id="experience" class="section"><div class="section-head"><div><p class="eyebrow">EXPERIENCE</p><h2>Industry <span>experience.</span></h2></div><p>Hands-on experience in building and maintaining business software.</p></div><article class="panel experience"><div class="experience-heading"><div><p class="mini-label">SOFTWARE DEVELOPMENT INTERN</p><h3>Stepfinity Software</h3></div><span class="date">May – July 2026 · On-site</span></div><p>Worked on modular full-stack components, backend services and business process automation.</p><div class="experience-grid"><div><h4>Full-stack development</h4><p>Built React and Flask components supporting business workflow automation and reservation features.</p></div><div><h4>Data integrity</h4><p>Worked on reservation workflows designed for concurrent requests, with ACID-compliant transactions.</p></div><div><h4>Database performance</h4><p>Contributed to SQL schema and index optimization for core REST API endpoints.</p></div><div><h4>Reliability</h4><p>Collaborated on debugging, diagnostics and resolving production issues with technical teams.</p></div></div><div class="tags"><span>React</span><span>Flask</span><span>REST APIs</span><span>SQL</span><span>Debugging</span></div></article></section>
+<section id="journey" class="section"><div class="section-head"><div><p class="eyebrow">JOURNEY & RECOGNITION</p><h2>Beyond <span>the code.</span></h2></div><p>Learning, collaboration and creativity are part of how I grow as an engineer.</p></div><div class="timeline">
+<article class="panel"><p class="mini-label">ACADEMIC JOURNEY</p><h3>VIT Bhopal University</h3><p>B.Tech, Computer Science and Engineering · 2024–2028. Coursework includes algorithms, operating systems, computer architecture, database systems, software engineering and cloud computing.</p></article>
+<article class="panel"><p class="mini-label">INNOVATION</p><h3>Registered design contribution</h3><p>Co-registered design: Smartphone Magnetic SSD Back Cover with Active Cooling Mechanism. Contributed to both the product concept and technical aspects. Registered 19 August 2026.</p></article>
+<article class="panel"><p class="mini-label">COLLABORATION</p><h3>Hackathon engineering</h3><p>Worked on AU-SANKALP as a collaborative multilingual banking assistant and explored industrial safety intelligence through ZERO-CHAIN AI.</p></article>
+<article class="panel"><p class="mini-label">LEADERSHIP</p><h3>Fine Arts Club · Event Management Lead</h3><p>Core member with event management responsibilities, combining coordination, teamwork and creativity.</p></article>
+<article class="panel"><p class="mini-label">CERTIFICATION · SEP 2026</p><h3>Microsoft Certified: Fabric Data Engineer Associate</h3><p>Data engineering, workflows and analytics foundations with Microsoft Fabric.</p></article><article class="panel"><p class="mini-label">ACHIEVEMENT</p><h3>Flipkart GRiD 7.0 · Semi-finalist</h3><p>Reached the semi-final stage of the national engineering competition.</p></article><article class="panel"><p class="mini-label">CONTINUOUS LEARNING</p><h3>Technical certifications</h3><p>Cloud Computing (NPTEL), Introduction to SQL (Coursera), and Internet of Things (Coursera).</p></article></div></section>
+<section id="contact" class="section contact"><div class="contact-inner"><p class="eyebrow">LET'S CONNECT</p><h2>Let's build something<br><span>meaningful.</span></h2><p>Open to internships, collaborations and conversations about technology, design and innovation.</p><div class="contact-links"><a class="contact-card" href="https://www.linkedin.com/in/yashika-shrivastava-230300304/" target="_blank" rel="noopener noreferrer"><span class="contact-mark">in</span><div><b>LinkedIn</b><small>Professional network</small></div></a><a class="contact-card" href="https://github.com/Yashikashrivastava30" target="_blank" rel="noopener noreferrer"><span class="contact-mark">&lt;/&gt;</span><div><b>GitHub</b><small>Projects & source code</small></div></a><a class="contact-card" href="https://leetcode.com/u/yashikasrivastava_/" target="_blank" rel="noopener noreferrer"><span class="contact-mark">LC</span><div><b>LeetCode</b><small>Problem solving</small></div></a></div></div></section>
+</main>
+<footer><div><b>ys<span>.</span></b><p>Designed with intention. Built with curiosity.</p></div><button id="replay-footer" class="replay-footer" type="button">Replay intro</button><a href="#home">Back to top</a><span>© 2026 Yashika Srivastava</span></footer>
+<dialog class="project-dialog" id="project-dialog"><button class="close-dialog" aria-label="Close project details">×</button><div id="dialog-content"></div></dialog>
+</div><script src="app.js"></script><script src="flight.js"></script>
+</body></html>

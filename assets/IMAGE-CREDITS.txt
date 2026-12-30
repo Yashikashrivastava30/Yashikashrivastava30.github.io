@@ -1,0 +1,5 @@
+Whirlpool Galaxy, Messier 51 (M51) and Companion.
+NASA, ESA, S. Beckwith (STScI), and the Hubble Heritage Team (STScI/AURA).
+Source: https://science.nasa.gov/image-detail/hubble_the_whirlpool_galaxy_and_companion_galaxy_m51_apr_2005/
+Used as an artistic background; the CSS applies darkening, color treatment and parallax.
+This website is not associated with or endorsed by NASA, ESA, or STScI.
